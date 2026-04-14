@@ -98,6 +98,7 @@ export default function PMPPrepApp() {
         <p style={{fontSize:"17px",color:C.muted,lineHeight:1.8,maxWidth:"540px",margin:"0 auto 44px"}}>Timed mock exams, AI coaching, personalized study plans. Built for serious PMP candidates.</p>
         <div style={{display:"flex",gap:"14px",justifyContent:"center",flexWrap:"wrap",marginBottom:"60px"}}>
           <button style={btn("primary")} onClick={startExam}>Start Mock Exam →</button>
+          <a href="https://buy.stripe.com/7sY6oHej18Kp50s7c2b7y00" target="_blank" style={{display:"inline-block",padding:"14px 32px",background:C.gold,color:"#000",fontFamily:"Georgia,serif",fontSize:"15px",letterSpacing:"1px",textDecoration:"none",marginTop:"8px"}}>Get Full Access — $19.99</a>
         </div>
         <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(190px,1fr))",gap:"1px",background:C.border,border:`1px solid ${C.border}`}}>
           {[["⏱","Mock Exams","Timed questions across all 3 ECO domains"],["🤖","AI Coaching","Explanations for every wrong answer"],["📊","Weak Areas","AI identifies your gaps"],["📅","Study Plans","2-week adaptive plans"]].map(([icon,title,desc])=>(
